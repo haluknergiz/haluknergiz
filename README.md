@@ -1,116 +1,197 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,100:1E5FFB&height=220&section=header&text=Haluk%20Nergiz&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Founder%20%40%20Flash%20Yaz%C4%B1l%C4%B1m%20%E2%80%A2%20Software%20%E2%80%A2%20Cloud%20%E2%80%A2%20Cyber%20Security&descSize=18&descAlignY=57" width="100%" alt="Haluk Nergiz" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1F44,100:1E5FFB&height=170&text=Haluk%20Nergiz&fontSize=46&fontColor=FFFFFF&fontAlignY=42&desc=Founder,%20Flash%20Yaz%C4%B1l%C4%B1m&descSize=17&descAlignY=68" width="100%" alt="Haluk Nergiz" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=1E5FFB&center=true&vCenter=true&width=720&lines=Founder+%40+Flash+Yaz%C4%B1l%C4%B1m;Military-grade+VPN+%E2%80%A2+CRM+%E2%80%A2+Cloud+PBX;Linux+%E2%80%A2+Bash+%E2%80%A2+Python;Cyber+Security+%26+Penetration+Testing;Web+%E2%80%A2+Mobile+%E2%80%A2+E-commerce+%E2%80%A2+AI" alt="Typing SVG" />
+**Software Engineering &nbsp;|&nbsp; Cloud Infrastructure &nbsp;|&nbsp; Cyber Security**
+
+<a href="https://flashyazilim.com"><img src="https://img.shields.io/badge/Website-flashyazilim.com-1E5FFB?style=flat&labelColor=0A1F44" alt="Website" /></a>
+<a href="mailto:info@flashyazilim.com"><img src="https://img.shields.io/badge/E--mail-info%40flashyazilim.com-1E5FFB?style=flat&labelColor=0A1F44" alt="E-mail" /></a>
+<a href="https://wa.me/908502420408"><img src="https://img.shields.io/badge/Phone-%2B90%20850%20242%2004%2008-1E5FFB?style=flat&labelColor=0A1F44" alt="Phone" /></a>
+<a href="https://www.instagram.com/flash.yazilim"><img src="https://img.shields.io/badge/Instagram-flash.yazilim-1E5FFB?style=flat&labelColor=0A1F44" alt="Instagram" /></a>
+<img src="https://img.shields.io/badge/Office-%C5%9Ei%C5%9Fli%2C%20Istanbul-1E5FFB?style=flat&labelColor=0A1F44" alt="Office" />
+
+</div>
+
+<br />
+
+## About
+
+I am the founder of **Flash Yazılım**, a software and digital solutions company based in Şişli, Istanbul, serving clients across Türkiye. We design, build and operate the systems a business runs on: websites and mobile apps, e-commerce infrastructure, cloud servers, business telephony, secure networking and AI-driven automation.
+
+My own background is in engineering. I work across all mainstream programming languages and choose the stack that fits the problem rather than the other way round. Most of my day is spent in Linux, and security is a constant part of the work, from hardening the servers we host to penetration testing with Kali Linux.
+
+<br />
+
+## Services
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://flashyazilim.com/cozumler/web-tasarim">Web Design &amp; Development</a></h4>
+      Responsive, fast and SEO-ready corporate websites built on clean code and designed to convert visitors into customers.
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://flashyazilim.com/cozumler/mobil-uygulama">Mobile Applications</a></h4>
+      Native and cross-platform iOS and Android apps with a strong focus on UX, performance and push notifications.
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://piksas.com">E-commerce Infrastructure</a></h4>
+      A ready-to-launch e-commerce platform delivered through our Piksas brand. Products, orders and customers in one panel, no coding required.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://flashyazilim.com/cozumler/yapay-zeka">AI Solutions</a></h4>
+      AI Call Center with natural-sounding voice agents available 24/7, AI-powered CRM and custom chatbots built around each business.
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://flashyazilim.com/cozumler/bulut-santral">Cloud PBX</a></h4>
+      A hardware-free cloud phone system: IVR menus, smart call routing and queues, call recording and agent reporting from a single panel.
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://flashyazilim.com/cozumler/kisisel-vpn">Personal VPN</a></h4>
+      Military-grade AES-256 encryption, a strict no-log policy and high-speed servers for private and secure browsing.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://flashyazilim.com/cozumler/hosting">Hosting &amp; Servers</a></h4>
+      NVMe-backed infrastructure protected by Cloudflare Tunnel with zero open ports and advanced DDoS mitigation.
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://flashyazilim.com/cozumler/otomasyon">Automation</a></h4>
+      Workflow automation, CRM, ERP, e-commerce and accounting integrations, and real-time data synchronisation between platforms.
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://flashyazilim.com/cozumler/dijital-pazarlama">Digital Marketing &amp; SEO</a></h4>
+      Technical SEO, content optimisation and data-driven performance campaigns on Google Ads, Meta and TikTok.
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## How We Work
+
+Every project follows the same transparent, agile process. Clients see progress at each stage and approve it before we move on.
+
+<table>
+  <tr>
+    <th width="20%">01<br />Discovery &amp; Strategy</th>
+    <th width="20%">02<br />Design &amp; Prototyping</th>
+    <th width="20%">03<br />Engineering</th>
+    <th width="20%">04<br />Testing &amp; Launch</th>
+    <th width="20%">05<br />Support &amp; Growth</th>
+  </tr>
+  <tr>
+    <td valign="top">Goal and requirements analysis<br />Market research<br />Scope and budget<br />Project roadmap</td>
+    <td valign="top">User experience research<br />Wireframes<br />UI design<br />Prototype and approval</td>
+    <td valign="top">Agile sprints<br />Code review<br />API and third-party integrations<br />Weekly progress updates</td>
+    <td valign="top">Functional and performance tests<br />Security testing<br />Deployment, DNS and SSL<br />Handover and training</td>
+    <td valign="top">Monitoring and backups<br />Updates and maintenance<br />SEO and campaign optimisation<br />Monthly reporting</td>
+  </tr>
+</table>
+
+**Standards we hold on every project**
+
+- **Security by default.** Zero open ports, encrypted connections, least-privilege access and a security review before go-live.
+- **Version control and documentation.** All code lives in Git with clear documentation, so nothing depends on a single person.
+- **Performance first.** Fast infrastructure, caching and lean front-end builds keep load times low.
+- **Data protection.** Personal data is processed in line with KVKK.
+- **One team, end to end.** Strategy, development, hosting and marketing are handled under one roof with a single point of contact.
+
+<br />
+
+## Technology
+
+I am fluent in all mainstream programming languages and comfortable across the full stack, from low-level systems work to front-end interfaces.
+
+**Languages**
 
 <p>
-  <a href="https://flashyazilim.com"><img src="https://img.shields.io/badge/flashyazilim.com-1E5FFB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.instagram.com/flash.yazilim"><img src="https://img.shields.io/badge/@flash.yazilim-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://wa.me/908502420408"><img src="https://img.shields.io/badge/0850_242_04_08-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <img src="https://komarev.com/ghpvc/?username=haluknergiz&color=0A1F44&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,php,java,kotlin,swift,dart,go,rust,cs,cpp,c,ruby,bash,powershell&perline=8" alt="Programming languages" />
 </p>
 
-</div>
+**Frameworks and Databases**
 
----
-
-## `$ whoami`
-
-```bash
-haluk@flash:~$ whoami
-Haluk Nergiz — Founder @ Flash Yazılım — Türkiye
-
-haluk@flash:~$ cat mission.txt
-I build secure, scalable systems for businesses:
-encrypted networks, cloud communication, CRM and automation.
-And I break systems — ethically — to make them stronger.
-
-haluk@flash:~$ ls ~/focus
-vpn/  cloud-pbx/  crm/  servers/  pentest/  web/  mobile/  ai/
-```
-
----
-
-## 🧰 Services · Flash Yazılım
-
-| | Service | What you get |
-|:-:|---|---|
-| 🔐 | **Military-grade VPN** | AES-256 encrypted private networks, secure remote access for teams and site-to-site tunnels between offices, running on our own dedicated servers |
-| ☎️ | **Cloud PBX (Bulut Santral)** | Virtual phone system with extensions, IVR menus, call routing and queues, and call recording; works from desk phones, mobile or the browser |
-| 📇 | **CRM · FlashCRM** | Customer and lead management, sales pipeline, task tracking and reporting in one panel |
-| 💬 | **AI Omnichannel Inbox** `beta` | WhatsApp, Instagram, Messenger and Telegram conversations in a single AI-powered inbox |
-| 🛡️ | **Cyber Security** | Penetration testing, vulnerability assessment, server hardening and detailed security reports |
-| 🖥️ | **Servers & Hosting** | Dedicated servers, Proxmox virtualization, LXC containers and managed hosting |
-| 🌐 | **Web & Mobile** | Corporate websites, web applications and mobile apps |
-| 🛒 | **E-commerce · [Piksas](https://piksas.com)** | Fully managed store: setup, online POS, shipping integration and ads in one monthly package |
-| 🤖 | **AI & Automation** | AI integrations and business process automation |
-| 📈 | **Performance Marketing** | Google, Meta and TikTok Ads management |
-
----
-
-## ⚙️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,git,github,html,css,js&perline=9" alt="Tech stack" />
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,flutter,mysql,postgres,mongodb,redis&perline=10" alt="Frameworks and databases" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Linux-0A1F44?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Bash-0A1F44?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Python-0A1F44?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Kali_Linux-0A1F44?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Proxmox_VE-0A1F44?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox" />
-  <img src="https://img.shields.io/badge/LXC-0A1F44?style=flat-square&logo=linuxcontainers&logoColor=white" alt="LXC" />
-  <img src="https://img.shields.io/badge/Nmap-1E5FFB?style=flat-square&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Metasploit-1E5FFB?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Burp_Suite-1E5FFB?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Wireshark-1E5FFB?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+**Infrastructure and Security**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,kali,docker,nginx,cloudflare,git,github&perline=9" alt="Infrastructure and security" />
 </p>
 
-| Area | Skills |
+| Area | Expertise |
 |---|---|
-| 🐧 **Linux & Bash** | Daily driver. Shell scripting, service and process management, networking, firewall configuration, server administration |
-| 🐍 **Python** | Automation scripts, integrations, data processing and custom security tooling |
-| 🖥️ **Infrastructure** | Dedicated servers, Proxmox VE, LXC containers, VPN gateways, web hosting |
-| 🛡️ **Security** | Kali Linux, network and web application penetration testing, OWASP Top 10, hardening |
+| **Software Development** | Full-stack web, mobile and backend development in JavaScript, TypeScript, Python, PHP, Java, Kotlin, Swift, Dart, Go, Rust, C#, C and C++ |
+| **Linux and Shell** | Daily Linux use, Bash scripting, service and process management, networking, firewall configuration and server administration |
+| **Infrastructure** | Dedicated servers, Proxmox VE virtualisation, LXC containers, Cloudflare Tunnel, VPN gateways and web hosting |
+| **Cyber Security** | Kali Linux, network and web application penetration testing, OWASP Top 10, vulnerability assessment and system hardening |
+| **AI and Automation** | LLM integrations, voice agents, chatbots, workflow automation and system integrations |
+| **Telephony** | Cloud PBX installation, IVR design, call routing and call centre reporting |
 
----
+<br />
 
-## 🛡️ Offensive Security
+## Cyber Security
 
-```text
-[ RECON ] ──► [ SCANNING ] ──► [ EXPLOITATION ] ──► [ POST-EXPLOIT ] ──► [ REPORT ]
-  OSINT          Nmap             Metasploit           Privilege esc.       Findings &
-  DNS / Whois    Vuln scanning    Burp Suite (web)     Lateral movement     remediation
-```
+Security is built into every project from day one, not added afterwards. Our penetration testing follows a structured methodology:
 
-- **Network pentest** · discovery, service enumeration, vulnerability verification
-- **Web application pentest** · OWASP Top 10, authentication and access control testing
-- **Hardening** · Linux servers, firewalls, VPN and remote access security
-- **Reporting** · clear findings with risk levels and step-by-step fixes
+| Phase | Scope |
+|---|---|
+| **Reconnaissance** | OSINT, DNS and WHOIS analysis, attack surface mapping |
+| **Scanning and Enumeration** | Port and service discovery, vulnerability scanning |
+| **Exploitation** | Controlled verification of findings, web application testing against OWASP Top 10 |
+| **Post-Exploitation** | Privilege escalation and lateral movement analysis |
+| **Reporting** | Findings ranked by risk, with clear remediation steps and a retest |
 
-> ⚠️ All security testing is performed only on systems with written authorization.
+<p>
+  <img src="https://img.shields.io/badge/Kali%20Linux-0A1F44?style=flat&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Nmap-0A1F44?style=flat" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Metasploit-0A1F44?style=flat&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-0A1F44?style=flat&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Wireshark-0A1F44?style=flat&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Python-0A1F44?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-0A1F44?style=flat&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
 
----
+<sub>All security testing is carried out only on systems covered by written authorisation.</sub>
 
-## 🇹🇷 Türkçe
+<br />
 
-**Flash Yazılım** kurucusuyum. İşletmelere uçtan uca teknoloji çözümleri sunuyoruz:
+## Products
 
-🔐 Askeri düzeyde şifreli **VPN** · ☎️ **Bulut santral** · 📇 **CRM** · 🛡️ **Siber güvenlik ve sızma testi** · 🖥️ **Sunucu ve barındırma** · 🌐 **Web ve mobil yazılım** · 🛒 **E-ticaret (Piksas)** · 🤖 **Yapay zeka otomasyonları** · 📈 **Google, Meta ve TikTok reklam yönetimi**
+| Product | Description |
+|---|---|
+| [**Piksas**](https://piksas.com) | E-commerce infrastructure that lets any business open an online store without writing code. Store setup, online POS, shipping integration and ad management in one monthly package. |
+| **FlashCRM** | CRM for growing businesses: customers, leads, sales pipeline and reporting in one place. Live demo available on request. |
 
----
+<br />
 
-## 🤝 Let's work together
+## Contact
 
-<div align="center">
+| | |
+|---|---|
+| **Website** | [flashyazilim.com](https://flashyazilim.com) |
+| **E-mail** | [info@flashyazilim.com](mailto:info@flashyazilim.com) |
+| **Phone / WhatsApp** | [+90 850 242 04 08](https://wa.me/908502420408) |
+| **Instagram** | [@flash.yazilim](https://www.instagram.com/flash.yazilim) |
+| **Office** | Şişli, Istanbul, Türkiye |
+| **Working hours** | Weekdays, 09:00 to 18:00 (GMT+3) |
 
-Need a secure VPN, a cloud PBX, a CRM or a security assessment? Let's talk.
+<br />
 
-<a href="https://flashyazilim.com"><img src="https://img.shields.io/badge/Visit-flashyazilim.com-1E5FFB?style=for-the-badge" alt="Website" /></a>
-<a href="https://wa.me/908502420408"><img src="https://img.shields.io/badge/WhatsApp-Message_us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<details>
+<summary><b>Türkçe</b></summary>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E5FFB,100:0A1F44&height=120&section=footer" width="100%" alt="" />
+<br />
 
-</div>
+Flash Yazılım'ın kurucusuyum. İstanbul Şişli merkezli şirketimizle Türkiye genelinde işletmelere uçtan uca dijital çözümler sunuyoruz: web sitesi tasarımı, mobil uygulama, e-ticaret altyapısı (Piksas), yapay zeka çözümleri (AI Call Center, AI CRM), bulut santral, kişisel VPN, hosting ve sunucu, otomasyon ile dijital pazarlama ve SEO.
+
+Tüm yaygın yazılım dillerinde geliştirme yapıyorum. Linux, Bash, Python, Kali Linux, siber güvenlik ve sızma testi alanlarında uzmanım.
+
+Teklif ve bilgi için: [info@flashyazilim.com](mailto:info@flashyazilim.com) · [+90 850 242 04 08](https://wa.me/908502420408)
+
+</details>
