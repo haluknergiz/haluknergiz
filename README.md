@@ -70,6 +70,8 @@ Most of my day is spent in the terminal. I build and run self-hosted infrastruct
 <p>
   <img src="https://img.shields.io/badge/OpenAI%20API-0A1F44?style=flat&logo=openai&logoColor=white" alt="OpenAI API" />
   <img src="https://img.shields.io/badge/Claude%20API-0A1F44?style=flat&logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/OpenRouter%20API-0A1F44?style=flat&logo=openrouter&logoColor=white" alt="OpenRouter API" />
+  <img src="https://img.shields.io/badge/AWS%20Cloud%20API-0A1F44?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS Cloud API" />
   <img src="https://img.shields.io/badge/n8n-0A1F44?style=flat&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Webhooks-0A1F44?style=flat" alt="Webhooks" />
   <img src="https://img.shields.io/badge/REST%20APIs-0A1F44?style=flat" alt="REST APIs" />
@@ -87,7 +89,7 @@ Most of my day is spent in the terminal. I build and run self-hosted infrastruct
 | **Virtualisation and Cloud** | Dedicated servers, Proxmox VE, KVM virtual machines, LXC containers, Docker and Docker Compose, backups and snapshots, Cloudflare DNS, WAF and Zero Trust tunnels |
 | **DevOps** | Git workflows, CI/CD with GitHub Actions, Nginx and Apache, SSL/TLS, automated deployments, server monitoring and log analysis |
 | **Cyber Security** | Network and web application penetration testing, OWASP Top 10, vulnerability assessment, OSINT, privilege escalation, SSH and server hardening, fail2ban, secure configuration review |
-| **AI and Automation** | LLM API integrations, RAG pipelines, voice agents and chatbots, workflow automation with n8n and webhooks, third-party API and data integrations |
+| **AI and Automation** | LLM API integrations (OpenAI, Claude, OpenRouter, AWS Cloud APIs), multi-model routing, RAG pipelines, voice agents and chatbots, workflow automation with n8n and webhooks, third-party API and data integrations |
 | **VoIP** | SIP, Asterisk-based PBX, IVR design, call routing and queues |
 
 <br />
@@ -143,6 +145,6 @@ Security is part of the design from day one, not something added afterwards. My 
 
 Yazılım mühendisiyim. Linux sunuculardan ve sanallaştırılmış altyapıdan backend servislere, API'lere, web ve mobil arayüzlere kadar uçtan uca çalışıyorum.
 
-**Uzmanlık alanlarım:** Linux ve Bash, Python, TypeScript ve Next.js ile full-stack geliştirme, Proxmox VE, LXC ve Docker ile altyapı yönetimi, ağ ve güvenlik duvarı yapılandırması, Cloudflare, VPN (WireGuard, OpenVPN), Kali Linux ile sızma testi, OWASP Top 10, sistem sıkılaştırma ve yapay zeka destekli otomasyon.
+**Uzmanlık alanlarım:** Linux ve Bash, Python, TypeScript ve Next.js ile full-stack geliştirme, Proxmox VE, LXC ve Docker ile altyapı yönetimi, ağ ve güvenlik duvarı yapılandırması, Cloudflare, VPN (WireGuard, OpenVPN), Kali Linux ile sızma testi, OWASP Top 10, sistem sıkılaştırma ve yapay zeka destekli otomasyon (OpenAI, Claude, OpenRouter ve AWS Cloud API entegrasyonları).
 
 </details>
