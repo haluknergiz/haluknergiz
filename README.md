@@ -1,27 +1,29 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Haluk Nergiz, Systems Engineer based in Istanbul. Infrastructure, data and security, designed, built and operated end to end." />
-</p>
+**Systems engineer.** I design, build and secure complete systems, from bare metal to the product people use, and I run them in production.
 
-<p align="center">
-I design, build and operate complete systems: bare-metal servers and networks, the data layer, the APIs on top, the products people use, and the security around all of it. Self-hosted where it makes sense, managed where it doesn't, automated everywhere.
-</p>
+Istanbul, Türkiye
 
-<p align="center">
-  <img src="assets/capabilities.svg" width="100%" alt="Capabilities: infrastructure, data, backend and APIs, applications, security, AI and automation." />
-</p>
+### Focus
 
-<p align="center">
-  <img src="assets/architecture.svg" width="100%" alt="Reference architecture: clients through a Cloudflare edge into self-hosted Proxmox VE infrastructure with reverse proxy, services, monitoring and data, plus managed backends and an AI layer, all under a security plane." />
-</p>
+**Infrastructure** — Self-hosted platforms on Proxmox VE, KVM, LXC and Docker. Networking, VPNs, DNS and zero-trust access through Cloudflare, with no open ports.
 
-<p align="center">
-  <img src="assets/security.svg" width="100%" alt="Offensive security methodology: reconnaissance, enumeration, exploitation, post-exploitation and reporting. Authorised engagements only." />
-</p>
+**Data** — PostgreSQL, MySQL, MongoDB and Redis, plus Firebase and Supabase for auth, realtime and storage. Schema design, replication, backup and recovery.
 
-<p align="center">
-  <img src="assets/toolchain.svg" width="100%" alt="Toolchain: Linux, Debian, Kali Linux, Proxmox, Docker, Nginx, Cloudflare, WireGuard, PostgreSQL, MySQL, Redis, MongoDB, Firebase, Supabase, Prisma, Grafana, TypeScript, Python, Bash, Node.js, Next.js, React, Flutter, Tailwind CSS, Claude API, ElevenLabs, n8n, Git, GitHub Actions, Google Cloud, Vercel, Asterisk." />
-</p>
+**Backend and product** — API-first services in TypeScript, Node.js and Python, plus SIP and Asterisk telephony. Web and mobile apps on Next.js, React and Flutter, built on one shared API layer.
 
-<p align="center">
-  <img src="assets/principles.svg" width="100%" alt="How I work: design the whole system, secure by default, automate the repeatable, everything in Git, measure then optimise." />
-</p>
+**Security** — Hardening and least privilege from the first commit. Offensive testing with Kali Linux, Burp Suite, Nmap and Metasploit, within authorised scope only.
+
+**AI** — LLM, voice, image and video models wired into production workflows: OpenAI, Claude, OpenRouter, ElevenLabs, Magnific, Kling and n8n.
+
+### Now
+
+- Building SaaS platforms and admin panels on Next.js, TypeScript and PostgreSQL
+- Running my own infrastructure on dedicated hardware
+- Bringing generative AI into systems that businesses run on
+
+### Principles
+
+1. Design the whole system. Infrastructure, data, services and security are planned together.
+2. Secure by default. No open ports, encrypted links, least privilege.
+3. Automate anything done twice.
+4. Everything in Git. Nothing depends on memory.
+5. Measure first, then optimise.
